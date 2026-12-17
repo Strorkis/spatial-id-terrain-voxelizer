@@ -41,7 +41,7 @@ importers:
         version: 19.2.3(@types/react@19.2.14)
       '@vitejs/plugin-react':
         specifier: ^5.1.1
-        version: 5.1.4(supports-color@7.2.0)(vite@7.3.7(@types/node@24.10.13))
+        version: 5.1.4(supports-color@7.2.0)(vite@7.3.8(@types/node@24.10.13))
       eslint:
         specifier: ^9.39.1
         version: 9.39.3(supports-color@7.2.0)
@@ -61,8 +61,8 @@ importers:
         specifier: ^8.46.4
         version: 8.56.0(eslint@9.39.3(supports-color@7.2.0))(supports-color@7.2.0)(typescript@5.9.3)
       vite:
-        specifier: ^7.3.7
-        version: 7.3.7(@types/node@24.10.13)
+        specifier: ^7.3.8
+        version: 7.3.8(@types/node@24.10.13)
 
 packages:
 
@@ -1556,8 +1556,8 @@ packages:
   uri-js@4.4.1:
     resolution: {integrity: sha512-7rKUyy33Q1yc98pQ1DAmLtwX109F7TIfWlW1Ydo8Wl1ii1SeHieeh0HHfPeL2fMXK6z0s8ecKs9frCuLJvndBg==}
 
-  vite@7.3.7:
-    resolution: {integrity: sha512-AHEzTORMbi7/7aXp7w7KZ5+DCUdSeLsJz0grY8xHpc9DHdYb0vQu6DqJfm2tOw3gDExNgPgnJTXxM6syYFHaCA==}
+  vite@7.3.8:
+    resolution: {integrity: sha512-3tTi78MAKhVk9h+YZVXMQ8POmneJuE97QUPAWtJghHzhH7BAyiqQOC2KZh1DWOsu/USB2cRXhznPByaabvYXfw==}
     engines: {node: ^20.19.0 || >=22.12.0}
     hasBin: true
     peerDependencies:
@@ -2513,7 +2513,7 @@ snapshots:
     optionalDependencies:
       maplibre-gl: 5.24.1
 
-  '@vitejs/plugin-react@5.1.4(supports-color@7.2.0)(vite@7.3.7(@types/node@24.10.13))':
+  '@vitejs/plugin-react@5.1.4(supports-color@7.2.0)(vite@7.3.8(@types/node@24.10.13))':
     dependencies:
       '@babel/core': 7.29.7(supports-color@7.2.0)
       '@babel/plugin-transform-react-jsx-self': 7.27.1(@babel/core@7.29.7(supports-color@7.2.0))
@@ -2521,7 +2521,7 @@ snapshots:
       '@rolldown/pluginutils': 1.0.0-rc.3
       '@types/babel__core': 7.20.5
       react-refresh: 0.18.0
-      vite: 7.3.7(@types/node@24.10.13)
+      vite: 7.3.8(@types/node@24.10.13)
     transitivePeerDependencies:
       - supports-color
 
@@ -3199,7 +3199,7 @@ snapshots:
     dependencies:
       punycode: 2.3.1
 
-  vite@7.3.7(@types/node@24.10.13):
+  vite@7.3.8(@types/node@24.10.13):
     dependencies:
       esbuild: 0.28.2
       fdir: 6.5.0(picomatch@4.0.7)
